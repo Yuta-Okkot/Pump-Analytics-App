@@ -2,4 +2,4 @@ pathlib
 matplotlib
 seaborn
 streamlit
-sklearn
+sklearn-learn
