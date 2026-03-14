@@ -1,5 +1,7 @@
-pathlib
+streamlit
+pandas
 matplotlib
 seaborn
-streamlit
-sklearn-learn
+scikit-learn
+xgboost
+openpyxl
